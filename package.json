@@ -1,0 +1,27 @@
+{
+  "name": "growthbook-experiment-cli",
+  "version": "1.0.0",
+  "description": "Create GrowthBook feature flags, draft experiments, and experiment-ref links (EXP-NNN naming)",
+  "private": false,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "growthbook-create-experiment": "src/create-experiment.cjs"
+  },
+  "scripts": {
+    "create-experiment": "node src/create-experiment.cjs",
+    "test": "node src/test-growthbook-lib.cjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "keywords": [
+    "growthbook",
+    "experiments",
+    "feature-flags",
+    "cli"
+  ],
+  "license": "MIT"
+}
